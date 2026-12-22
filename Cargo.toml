@@ -1,0 +1,20 @@
+[package]
+name = "airport-parking-index"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+authors = ["Park & Keep <contact@parkandkeep.com>"]
+description = "Park & Keep airport parking index: car parks serving European airports, with public prices for 3, 7 and 14-day stays. Embedded data, no network access."
+license = "MIT AND CC-BY-4.0"
+homepage = "https://parkandkeep.com/en/data/airport-parking-index"
+documentation = "https://docs.rs/airport-parking-index"
+repository = "https://github.com/tresor4k/airport-parking-index-rs"
+readme = "README.md"
+keywords = ["airport", "parking", "prices", "open-data", "travel"]
+categories = ["data-structures"]
+include = ["src/**/*.rs", "data/*", "README.md", "LICENSE"]
+
+[dependencies]
+
+[dev-dependencies]
+serde_json = "1"
